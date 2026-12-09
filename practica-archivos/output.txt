@@ -1,0 +1,7 @@
+total 12
+-rw-rw-r-- 1 ed ed      119 dic  8 11:07 copyfile-2
+-rw-rw-r-- 2 ed ed      119 dic  8 11:08 filename
+-rw-rw-r-- 2 ed ed      119 dic  8 11:08 hardlink
+-rw-rw-r-- 1 ed ed        0 dic  9 14:47 output.txt
+lrwxrwxrwx 1 ed ed        8 dic  8 11:08 symlink -> filename
+-rwxr-xr-x 1 ed special   0 dic  8 11:28 testfile
